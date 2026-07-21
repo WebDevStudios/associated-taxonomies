@@ -3,7 +3,7 @@
  /**
   * The plugin bootstrap file
   *
-  * @link              https://robertdevore.com
+  * @link              https://webdevstudios.com/
   * @since             1.0.0
   * @package           Associated_Taxonomies
   *
@@ -11,15 +11,15 @@
   *
   * Plugin Name: Associated Taxonomies
   * Description: Adds a field to associate terms within the same taxonomy.
-  * Plugin URI:  https://github.com/robertdevore/associated-taxonomies/
+  * Plugin URI:  https://github.com/WebDevStudios/associated-taxonomies/
   * Version:     1.0.1
-  * Author:      Robert DeVore
-  * Author URI:  https://robertdevore.com/
+  * Author:      WebDevStudios
+  * Author URI:  https://webdevstudios.com/
   * License:     GPL-2.0+
   * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
   * Text Domain: associated-taxonomies
   * Domain Path: /languages
-  * Update URI:  https://github.com/robertdevore/associated-taxonomies/
+  * Update URI:  https://github.com/WebDevStudios/associated-taxonomies/
   */
  
 // Exit if accessed directly.
@@ -35,7 +35,7 @@ require 'vendor/plugin-update-checker/plugin-update-checker.php';
 use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
 
 $myUpdateChecker = PucFactory::buildUpdateChecker(
-    'https://github.com/robertdevore/associated-taxonomies/',
+    'https://github.com/WebDevStudios/associated-taxonomies/',
     __FILE__,
     'associated-taxonomies'
 );

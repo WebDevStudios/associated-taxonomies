@@ -1,5 +1,8 @@
 # Associated Taxonomies
-Associated Taxonomies is a free WordPress® plugin designed to enhance your taxonomy management by allowing you to associate terms within the same taxonomy. 
+
+[![WebDevStudios. Your Success is Our Mission.](https://webdevstudios.com/wp-content/uploads/2024/02/wds-banner.png)](https://webdevstudios.com/contact/)
+
+Associated Taxonomies is a free WordPress® plugin designed to enhance your taxonomy management by allowing you to associate terms within the same taxonomy.
 
 It simplifies term relationships, offering an intuitive way to manage and display associated terms for categories, tags, and custom taxonomies.
 
@@ -13,7 +16,7 @@ It simplifies term relationships, offering an intuitive way to manage and displa
 
 ## Installation
 
-1. Download the plugin from the [GitHub repository](https://github.com/robertdevore/associated-taxonomies/).
+1. Download the plugin from the [GitHub repository](https://github.com/WebDevStudios/associated-taxonomies/).
 2. Upload the plugin folder to the `/wp-content/plugins/` directory.
 3. Activate the plugin through the **Plugins** menu in WordPress.
 4. Enjoy enhanced taxonomy management!
@@ -93,9 +96,27 @@ This plugin uses the [YahnisElsts/PluginUpdateChecker](https://github.com/Yahnis
 
 Your contributions are welcomed and appreciated! Feel free to:
 
-- Submit issues or feature requests on the [GitHub repository](https://github.com/robertdevore/associated-taxonomies/).
+- Submit issues or feature requests on the [GitHub repository](https://github.com/WebDevStudios/associated-taxonomies/).
 - Fork the repository, make your changes, and submit a pull request.
+
+## Coding Standards
+
+WebDevStudios follows the WordPress Coding Standards.
+
+To view the baseline standards, click the links below.
+
+[CSS Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/css/)
+
+[HTML Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/html/)
+
+[JavaScript Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/)
+
+[PHP Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/)
+
+[Markdown Standards](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md)
 
 ## License
 
-This plugin is licensed under the [GNU General Public License v2.0](http://www.gnu.org/licenses/gpl-2.0.txt).
+This plugin is licensed under the [GPL-2.0-or-later](http://www.gnu.org/licenses/gpl-2.0.txt) license. See the [LICENSE](LICENSE) file for details.
+
+Special thanks to [Robert DeVore](https://github.com/robertdevore/) for the initial creation and maintenance of this plugin.
