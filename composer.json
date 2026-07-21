@@ -1,5 +1,21 @@
 {
-    "require": {
-        "robertdevore/wpcom-check": "^1.0"
-    }
+	"name": "webdevstudios/associated-taxonomies",
+	"description": "Adds a field to associate terms within the same taxonomy.",
+	"type": "wordpress-plugin",
+	"authors": [
+		{
+			"name": "WebDevStudios",
+			"email": "hosting@webdevstudios.com",
+			"role": "Developer"
+		},
+		{
+			"name": "Robert DeVore",
+			"role": "Developer Emeritus"
+		}
+	],
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4",
+		"robertdevore/wpcom-check": "^1.0"
+	}
 }

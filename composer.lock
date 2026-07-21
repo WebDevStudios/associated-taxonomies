@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "455764cd9b78270c5af3fb1bf25af96e",
+    "content-hash": "8fb029b8fde615fb56eff2335b675436",
     "packages": [
         {
             "name": "robertdevore/wpcom-check",
@@ -66,7 +66,9 @@
     "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": {},
+    "platform": {
+        "php": ">=7.4"
+    },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
